@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/0875-koko-eating-bananas) |
 | [1254-number-of-closed-islands](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/0146-lru-cache) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/0166-fraction-to-recurring-decimal) |
 | [0205-isomorphic-strings](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/0205-isomorphic-strings) |
+| [1357-apply-discount-every-n-orders](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/0232-implement-queue-using-stacks) |
+| [1357-apply-discount-every-n-orders](https://github.com/Pranshi224/CompleteDsaLearning/tree/master/1357-apply-discount-every-n-orders) |
 ## Doubly-Linked List
 |  |
 | ------- |
