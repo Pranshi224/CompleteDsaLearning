@@ -1,0 +1,52 @@
+import java.util.*;
+
+class Solution {
+    private int[] parent;
+
+    public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
+        int n = s.length();
+        parent = new int[n];
+        
+        // Har index ko initially khud ka parent banao
+        for (int i = 0; i < n; i++) {
+            parent[i] = i;
+        }
+
+        // Connected indices ko ek group (component) mein merge karo
+        for (List<Integer> pair : pairs) {
+            union(pair.get(0), pair.get(1));
+        }
+
+        // Har connected component ke characters ko PriorityQueue (min-heap) mein store karo
+        // taaki wo automatically lexicographical (sorted) order mein rahein
+        Map<Integer, PriorityQueue<Character>> components = new HashMap<>();
+        for (int i = 0; i < n; i++) {
+            int root = find(i);
+            components.computeIfAbsent(root, k -> new PriorityQueue<>()).offer(s.charAt(i));
+        }
+
+        // Final string build karo: har index par uske group ka sabse chhota character daalo
+        StringBuilder result = new StringBuilder();
+        for (int i = 0; i < n; i++) {
+            int root = find(i);
+            result.append(components.get(root).poll());
+        }
+
+        return result.toString();
+    }
+
+    private int find(int x) {
+        if (parent[x] != x) {
+            parent[x] = find(parent[x]); // Path compression
+        }
+        return parent[x];
+    }
+
+    private void union(int x, int y) {
+        int rootX = find(x);
+        int rootY = find(y);
+        if (rootX != rootY) {
+            parent[rootX] = rootY;
+        }
+    }
+}
